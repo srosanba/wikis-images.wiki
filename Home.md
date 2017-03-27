@@ -1,16 +1,10 @@
 Testing various ways of including images in wikis.
 
-## Full URL of image stored outside of wiki
-
-```
-![full url](https://github.com/srosanba/wikis-images/blob/master/img/iris_by_datavalues.png)
-```
-
-![full url](https://github.com/srosanba/wikis-images/blob/master/img/iris_by_datavalues.png)
-
 ## Relative URL of image stored inside of wiki
 
 ### Double-braces version
+
+This syntax *does* work.
 
 ```
 [[img/iris_by_datavalues.png]]
@@ -19,6 +13,8 @@ Testing various ways of including images in wikis.
 [[img/iris_by_datavalues.png]]
 
 ### Alt text version
+
+This syntax *does not* work. 
 
 ```
 ![relative url](img/iris_by_datavalues.png)
