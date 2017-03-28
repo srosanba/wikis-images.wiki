@@ -4,29 +4,33 @@ Testing various ways of including images in wikis.
 
 ### Cloned repository
 
-This is what the wiki repository looks like on my local drive.
+This is what the wiki repository looks like on my local drive. This makes it look like the images are one level down from the wiki's markdown file.
 
 [[img/cloned_repo.png]]
 
 ### Double-braces syntax
 
-This syntax *does* work. But there's no alt text.
+This syntax *does* work. 
 
 ```
 [[img/iris_by_datavalues.png]]
 ```
 
 [[img/iris_by_datavalues.png]]
+
+But there's no alt text.
 
 ### Alt text fail
 
-This syntax *does not* work. Turns out that the URL for images saved in wikis is not what you'd expect.
+This syntax *does not* work. 
 
 ```
 ![relative url](img/iris_by_datavalues.png)
 ```
 
 ![relative url](img/iris_by_datavalues.png)
+
+Turns out that the URL for images saved in wikis is not what you'd expect.
 
 ### Alt text success
 
