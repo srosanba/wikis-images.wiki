@@ -4,9 +4,9 @@ Testing various ways of including images in wikis.
 
 ### Cloned repository
 
-This is what the wiki repository looks like on my local drive. This makes it look like the images are one level down from the wiki's markdown file.
+This is a screen shot of what *this* wiki's repository looks like on my local drive. This screen shot makes it look like the images are stored one level down from the wiki's markdown file.
 
-[[img/cloned_repo.png]]
+<kbd>[[img/cloned_repo.png]]</kbd>
 
 ### Double-braces syntax
 
