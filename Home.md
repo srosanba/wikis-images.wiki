@@ -30,17 +30,28 @@ This syntax *does not* work.
 
 ![relative url](img/iris_by_datavalues.png)
 
-Turns out that the URL for images saved in wikis is not what you'd expect.
+Turns out that the URL for images saved in wikis is not what you'd expect. If you right-click on the image and select "Copy Image Location" you get this:
+
+* https://github.com/srosanba/wikis-images/wiki/img/iris_by_datavalues.png
+
+This is exactly where the cloned repository leads you to believe your image is stored. 
+**However**, upon pasting this location in the address bar you are immediately redirected to this:
+
+* https://raw.githubusercontent.com/wiki/srosanba/wikis-images/img/iris_by_datavalues.png
+
+So, something funky is going on in the background. 
 
 ### Alt text success
 
-This syntax *does* work. Details found [here](https://help.github.com/articles/adding-images-to-wikis/).
+This syntax *does* work. 
 
 ```
 [[img/iris_by_datavalues.png|alt=relative url]]
 ```
 
 [[img/iris_by_datavalues.png|alt=relative url]]
+
+"Documentation" found [here](https://help.github.com/articles/adding-images-to-wikis/).
 
 ## GOTCHA!!!
 
