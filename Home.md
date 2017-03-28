@@ -4,11 +4,11 @@ Testing various ways of including images in wikis.
 
 ### Cloned repository
 
-This is what the cloned repository looks like.
+This is what the wiki repository looks like on my local drive.
 
 [[img/cloned_repo.png]]
 
-### Double-braces version
+### Double-braces syntax
 
 This syntax *does* work. But there's no alt text.
 
@@ -38,3 +38,6 @@ This syntax *does* work. Details found [here](https://help.github.com/articles/a
 
 [[img/iris_by_datavalues.png|alt=relative url]]
 
+## GOTCHA!!!
+
+The exact opposite is true in the Atom editor. The "alt text fail" version previews properly in Atom, but neither "double-braces" nor "alt text success" previews properly in Atom.
