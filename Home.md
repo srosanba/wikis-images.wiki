@@ -1,6 +1,12 @@
 Testing various ways of including images in wikis.
 
-## Relative URL of image stored inside of wiki
+## Relative URL of image stored inside a wiki
+
+### Cloned repository
+
+This is what the cloned repository looks like.
+
+[[img/cloned_repo.png]]
 
 ### Double-braces version
 
