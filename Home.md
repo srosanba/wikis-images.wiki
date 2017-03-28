@@ -4,7 +4,7 @@ Testing various ways of including images in wikis.
 
 ### Double-braces version
 
-This syntax *does* work.
+This syntax *does* work. But there's no alt text.
 
 ```
 [[img/iris_by_datavalues.png]]
@@ -12,13 +12,23 @@ This syntax *does* work.
 
 [[img/iris_by_datavalues.png]]
 
-### Alt text version
+### Alt text fail
 
-This syntax *does not* work. 
+This syntax *does not* work. Turns out that the URL for images saved in wikis is not what you'd expect.
 
 ```
 ![relative url](img/iris_by_datavalues.png)
 ```
 
 ![relative url](img/iris_by_datavalues.png)
+
+### Alt text success
+
+This syntax *does* work. Details found [here](https://help.github.com/articles/adding-images-to-wikis/).
+
+```
+[[img/iris_by_datavalues.png|alt=relative url]]
+```
+
+[[img/iris_by_datavalues.png|alt=relative url]]
 
